@@ -6,7 +6,7 @@ class ApiService {
   static final ApiService instance = ApiService._();
   ApiService._();
 
-  static const String baseUrl = 'https://restobay.com';
+  static const String baseUrl = 'https://admin.restobay.com';
   static const String apiBase = '$baseUrl/api';
 
   String? _token;
